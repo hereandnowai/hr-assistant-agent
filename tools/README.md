@@ -14,9 +14,9 @@ Think of a new HR assistant on their first day. They can read the handbook right
 
 1. Open the agent and go to **Tools**. A new agent built as in [the build steps](../docs/build-steps.md) shows this section empty.
 2. Select the plus, search for **Office 365 Outlook**, and choose **Send an email (V2)**.
-3. The first time, Copilot Studio asks you to create a connection. You sign in with your own account in Microsoft's sign-in window.
-4. Before you add the tool, set it so the agent **asks the user before it runs**, where your version of Copilot Studio offers that setting. The agent instructions also say: show the full draft and send only after a clear "yes".
-5. Add the tool and save the agent.
+3. Select **Add**. The tool appears under **Tools**. Open it to see its details: the connection it uses (Copilot Studio uses an account connection; if it asks you to sign in, do it in Microsoft's own sign-in window), and the inputs To, Subject and Body, which the agent fills in by itself.
+4. This tool dialog has no "ask before running" switch. The safety comes from the agent's instructions: show the full draft email first, and send only after the person clearly says "yes". We tested it: the agent shows the draft, and when we answer "No, don't send it", it confirms nothing was sent.
+5. Save the agent.
 
 ## Honest notes
 

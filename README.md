@@ -55,10 +55,10 @@ No GitHub account is needed to download the ZIP.
 ## Build it in about ten minutes
 
 1. Sign in at [copilotstudio.microsoft.com](https://copilotstudio.microsoft.com) with a work or school account.
-2. Create a new agent and name it `Caramel AI`.
+2. Create a new agent and name it `Caramel AI HR Assistant`.
 3. Paste [instructions/agent-instructions.md](instructions/agent-instructions.md) into **Instructions**.
 4. Remove the default tool and the default knowledge source the new agent comes with, so it answers only from your documents.
-5. Add the four files from `knowledge/` and wait until they show as ready.
+5. Save once, then add the four files from `knowledge/` and wait until the upload message finishes and the four files appear under Knowledge.
 6. Upload the four skills, one `SKILL.md` at a time.
 7. Save, then test with the prompts in [docs/test-prompts.md](docs/test-prompts.md).
 8. Optional: connect one tool, as described in [tools/README.md](tools/README.md).

@@ -15,7 +15,7 @@ Every rule has a section number (for example, Section 2.1), so the agent can tel
 
 ## How to add them
 
-Open your agent in Copilot Studio, select the plus next to **Knowledge**, upload the four files from the `knowledge` folder you unzipped (`hr-assistant-agent-main/knowledge/`), select **Add to agent**, and wait until each file shows that it is ready before you test.
+Open your agent in Copilot Studio, select the plus next to **Knowledge**, upload the four files from the `knowledge` folder you unzipped (`hr-assistant-agent-main/knowledge/`), select **Add to agent**, and wait until the upload message finishes and the four files appear under Knowledge before you test.
 
 ## Gaps on purpose
 
