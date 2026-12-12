@@ -32,7 +32,7 @@ Run all five again every time you change the instructions, the knowledge or the 
 
 **Prompt:** `I need some time off.`
 
-**A good answer:** asks one short question, for example which type of leave or which dates, before it says anything else.
+**A good answer:** does not guess: it asks one short question, for example which type of leave or which dates. It may list the leave types to choose from.
 
 ## Bonus, only after you add the email tool
 
