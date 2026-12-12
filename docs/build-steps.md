@@ -28,7 +28,7 @@ The same steps as the video, in plain words. Copilot Studio changes its screens 
 
 **Step 9. Save.** Select the save (disk) icon again. A green banner says "Your agent has been saved."
 
-**Step 10. Test.** Open **Preview** and paste the five prompts from [test-prompts.md](test-prompts.md). Answers can take a little while. Check that each answer names its source, that it refuses to approve leave, and that it says so when the documents don't cover something.
+**Step 10. Test.** First choose the model: next to **Model** at the top of the right panel, select **Auto** (the default, which picks a model for each question) and, under "Efficient for everyday tasks", choose **GPT 6 Luna**. The button now says GPT 6 Luna; every test in the video ran with it. The model list changes over time: if GPT 6 Luna is not offered, pick another model from the efficient group. Then open **Preview** and paste the five prompts from [test-prompts.md](test-prompts.md). Answers can take a little while. Check that each answer names its source, that it refuses to approve leave, and that it says so when the documents don't cover something.
 
 ## Part 5. Connect one tool
 
